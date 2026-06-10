@@ -1,0 +1,6 @@
+framework module Pods_YHDOINAE {
+  umbrella header "Pods-YHDOINAE-umbrella.h"
+
+  export *
+  module * { export * }
+}
